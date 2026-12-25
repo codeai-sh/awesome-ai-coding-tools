@@ -53,6 +53,16 @@ Listing is free. The badge is optional and does not change a listing, its positi
 </a>
 ```
 
+## Automated check
+
+Every pull request is checked by [`scripts/check_submission.py`](scripts/check_submission.py), always in the version on `main`. A submission may:
+
+- change only `README.md`, and only add lines: up to 5 new entries, each under one of the six categories,
+- use the one-line format above, in plain text, with an `https://` link that has no parameters,
+- name a tool that is not already on the list.
+
+The result on the pull request says what to fix. To change or remove an existing entry, please open an issue.
+
 ## Review
 
 We read every submission. A tool is added once its profile is written and checked, which is also when it appears on codeai.sh. We may decline tools that are out of scope, not publicly available, or that we cannot verify from public pages.
