@@ -1,0 +1,70 @@
+name: Submit an AI coding tool
+description: Suggest an AI coding tool to add to the codeai.sh list.
+title: "[Submit]: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing to the **codeai.sh** list. Please fill in every required field. See CONTRIBUTING.md for what belongs here. Listing is free.
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Website or repository URL
+      description: The maker's own site, or the public repository.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Terminal agents
+        - AI editors
+        - IDE extensions
+        - Agent apps
+        - Cloud agents and app builders
+        - AI code review
+        - Other (suggest a new category)
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-line description
+      description: One factual sentence describing what it does. No superlatives.
+    validations:
+      required: true
+  - type: input
+    id: pricing_url
+    attributes:
+      label: Pricing page URL
+      description: The public page that states the price, or that the tool is free.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Licence
+      description: For example MIT, Apache-2.0 or proprietary.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The URL is live and anyone can use or sign up for the tool today.
+          required: true
+        - label: I am the maker, or I am suggesting this tool as a user.
+          required: true
+        - label: This tool is not already on the list.
+          required: true
