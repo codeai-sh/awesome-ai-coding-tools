@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check a pull request to the list.
 
-Runs from main (pull_request_target), never from the pull request. The pull request is only data: its
+Runs from main, never from the pull request. The pull request is only data: its
 README.md is read through GitHub's API as text. Nothing from it is executed and no link in it is opened.
 
   GITHUB_TOKEN=... python3 -I scripts/check_submission.py --repo owner/name --pr 12 [--sha <commit>]
