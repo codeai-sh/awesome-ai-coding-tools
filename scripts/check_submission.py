@@ -25,6 +25,12 @@ MAX_BYTES = 1_000_000
 MAX_NEW = 5
 CATEGORIES = {
     "Terminal agents", "AI editors", "IDE extensions", "Agent apps", "Cloud agents and app builders", "AI code review",
+    "Hosting for AI apps", "Databases for AI apps", "Model APIs and local model runners", "AI agent frameworks",
+    "LLM monitoring and evaluation tools", "AI testing tools", "AI documentation tools",
+    "AI assistants", "AI research and search tools",
+    "AI image generators", "AI video tools", "AI voice and music tools", "AI writing tools", "AI design and website tools",
+    "AI meeting assistants", "AI automation tools", "AI productivity tools", "AI marketing and SEO tools",
+    "AI data analysis tools", "AI customer support tools", "AI sales tools",
 }
 ENTRY = re.compile(r"- \[([^\[\]]{1,60})\]\(([^()\s]{1,200})\) - (.{10,200}\.)")
 LISTED = re.compile(r"- \[([^\]]+)\]\(([^)\s]+)\)")
@@ -102,7 +108,7 @@ def judge(before, after, now):
             name, url, text = entry.groups()
             shown = clean(name, 60)
             if section not in CATEGORIES:
-                errors.append(f"`{shown}` must go under one of the six tool categories")
+                errors.append(f"`{shown}` must go under one of the tool categories")
             if MARKUP.search(name) or MARKUP.search(text):
                 errors.append(f"`{shown}` name and description must be plain text: no Markdown, HTML, links or @names")
             if PRAISE.search(text):
