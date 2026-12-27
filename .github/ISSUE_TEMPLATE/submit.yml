@@ -1,5 +1,5 @@
-name: Submit an AI coding tool
-description: Suggest an AI coding tool to add to the codeai.sh list.
+name: Submit an AI tool
+description: Suggest an AI tool, app or site to add to the codeai.sh list.
 title: "[Submit]: "
 labels: ["submission"]
 body:
@@ -7,6 +7,12 @@ body:
     attributes:
       value: |
         Thanks for contributing to the **codeai.sh** list. Please fill in every required field. See CONTRIBUTING.md for what belongs here. Listing is free.
+
+        **Add our badge to any public page on your official website or docs domain (for example a docs page, a partners or about page, or the footer; a GitHub README alone does not qualify) before you submit, to get a faster, free review (Verified Fast-Track).** Make sure the badge is live first, and include the address of that page so we can check it.
+
+        Standard review stays open as a second path: tools from established official vendors, and open-source tools with 500 or more GitHub stars, can be submitted without a badge.
+
+        The badge to copy is on [codeai.sh/claim](https://codeai.sh/claim).
   - type: input
     id: name
     attributes:
@@ -32,6 +38,27 @@ body:
         - Agent apps
         - Cloud agents and app builders
         - AI code review
+        - Hosting for AI apps
+        - Databases for AI apps
+        - Model APIs and local model runners
+        - AI agent frameworks
+        - LLM monitoring and evaluation tools
+        - AI testing tools
+        - AI documentation tools
+        - AI assistants
+        - AI research and search tools
+        - AI image generators
+        - AI video tools
+        - AI voice and music tools
+        - AI writing tools
+        - AI design and website tools
+        - AI meeting assistants
+        - AI automation tools
+        - AI productivity tools
+        - AI marketing and SEO tools
+        - AI data analysis tools
+        - AI customer support tools
+        - AI sales tools
         - Other (suggest a new category)
     validations:
       required: true
@@ -57,6 +84,14 @@ body:
       description: For example MIT, Apache-2.0 or proprietary.
     validations:
       required: false
+  - type: input
+    id: badge_url
+    attributes:
+      label: Page that shows our badge (for the fast track)
+      description: Any public page on your official website or docs that shows the Listed on codeai.sh badge, not a GitHub README. Leave this empty only if the tool comes from an established official vendor or has 500 or more GitHub stars.
+      placeholder: https://example.com/about
+    validations:
+      required: false
   - type: checkboxes
     id: checks
     attributes:
@@ -67,4 +102,10 @@ body:
         - label: I am the maker, or I am suggesting this tool as a user.
           required: true
         - label: This tool is not already on the list.
+          required: true
+        - label: "It meets the [rules for new submissions](https://github.com/codeai-sh/top-ai-tools-directory/blob/main/CONTRIBUTING.md#rules-for-new-submissions): its own website domain (no temporary, preview or free hosting address), a named person or company with a working contact, a privacy policy if it has accounts or user data, and a clear licence if it is open source."
+          required: true
+        - label: "It is not a crypto trading, wallet or token product (unless from an established, named company), and not a copy, thin wrapper or bulk submission."
+          required: true
+        - label: "I understand that the badge gets a faster review, not automatic approval."
           required: true

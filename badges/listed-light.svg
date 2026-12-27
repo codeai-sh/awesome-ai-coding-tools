@@ -2,9 +2,9 @@
   <title>Listed on codeai.sh</title>
   <rect x="0.5" y="0.5" width="125" height="37" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
   <g transform="translate(13 10) scale(0.28125)">
-    <rect width="64" height="64" rx="15" fill="#111111"/>
-    <path d="M39.5 20.5A15 15 0 1 0 39.5 43.5" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" fill="none"/>
-    <rect x="40" y="27.5" width="9" height="9" rx="2" fill="#FFFFFF"/>
+    <rect width="64" height="64" rx="14" fill="#111111"/>
+    <path d="M14.5 17L29 31.5L14.5 46" stroke="#FFFFFF" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M44.5 31Q47.5 39.5 56 42.5Q47.5 45.5 44.5 54Q41.5 45.5 33 42.5Q41.5 39.5 44.5 31Z" fill="#FFFFFF"/>
   </g>
   <line x1="41.5" y1="10" x2="41.5" y2="28" stroke="#E4E4E7" stroke-width="1"/>
   <text x="52" y="15.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="500" letter-spacing="0.68" fill="#71717A">LISTED ON</text>
